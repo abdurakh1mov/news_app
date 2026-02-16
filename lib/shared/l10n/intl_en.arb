@@ -1,0 +1,22 @@
+{
+    "@@locale": "en",
+    "appTitle": "News App",
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "logout": "Logout",
+    "home": "Home",
+    "settings": "Settings",
+    "profile": "Profile",
+    "continueWithGoogle": "Continue with Google",
+    "resetPassword": "Reset Password",
+    "enterEmail": "Enter your email",
+    "signUpScreen": "Sign Up Screen",
+    "repeatPassword": "Repeat Password",
+    "atLeast8Chars": "Password must be at least 8 characters",
+    "includeUppercase": "Include at least one uppercase letter",
+    "includeNumber": "Include at least one number",
+    "passwordMatch": "Passwords must match",
+    "send": "Send"
+}

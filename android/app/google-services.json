@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "492700038543",
+    "project_id": "news-app-61bb2",
+    "storage_bucket": "news-app-61bb2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:492700038543:android:a8143a7142484048e887fa",
+        "android_client_info": {
+          "package_name": "com.example.news_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "492700038543-falgmkqo0mj08rupvn5smh5ofpo2n0qn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEzsYsfJdmpxdWx9YQubFB4ZoerN2wOL0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "492700038543-falgmkqo0mj08rupvn5smh5ofpo2n0qn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "492700038543-rleh731g12lshhbtbhkcu9a1ju77d2u3.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.newsApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,22 @@
+{
+    "@@locale": "uz",
+    "appTitle": "Yangiliklar Ilovasi",
+    "login": "Kirish",
+    "signup": "Ro'yxatdan o'tish",
+    "email": "Elektron pochta",
+    "password": "Parol",
+    "logout": "Chiqish",
+    "home": "Bosh sahifa",
+    "settings": "Sozlamalar",
+    "profile": "Profil",
+    "continueWithGoogle": "Google bilan davom etish",
+    "resetPassword": "Parolni tiklash",
+    "enterEmail": "Elektron pochtangizni kiriting",
+    "signUpScreen": "Ro'yxatdan o'tish ekrani",
+    "repeatPassword": "Parolni takrorlang",
+    "atLeast8Chars": "Parol kamida 8 ta belgidan iborat bo'lishi kerak",
+    "includeUppercase": "Kamida bitta katta harfni qo'shing",
+    "includeNumber": "Kamida bitta raqam qo'shing",
+    "passwordMatch": "Parollar mos kelishi kerak",
+    "send": "Yuborish"
+}

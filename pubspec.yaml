@@ -1,0 +1,91 @@
+name: news_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # Responsive qilish uchun local package
+  flexible_size:
+    path: packages/flexible_size
+  # Global component larni shu yerga saqlab qo'yish uchun libga aralashtirmang!!!
+  screen:
+    path: packages/screen
+
+    
+  cupertino_icons: ^1.0.8
+  envied: ^1.1.1
+  flutter_svg: ^2.2.3
+  freezed_annotation: ^3.1.0
+  built_value: ^8.11.1
+  built_collection: ^5.1.1
+  flutter_bloc: ^9.1.0
+  get_it: ^8.0.3
+  go_router: ^17.0.1
+  firebase_core: ^4.3.0
+  firebase_auth: ^6.1.3
+  google_sign_in: ^7.2.0
+  cloud_firestore: ^6.1.1
+  injectable: ^2.7.1
+
+  # .g.dart fayllarini yaratish uchun kerak
+  json_serializable: ^6.12.0
+  dio: ^5.9.1
+  dartz: ^0.10.1
+  equatable: ^2.0.8
+  flutter_secure_storage: ^10.0.0
+  shared_preferences: ^2.5.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.9.0
+  freezed: ^3.2.3
+  flutter_gen_runner: ^5.12.0
+  envied_generator: ^1.3.1
+  injectable_generator: ^2.9.0
+  intl_utils: ^2.8.12
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/
+    - assets/fonts/
+    - assets/icons/
+    - assets/images/
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/extra-bold.ttf
+          weight: 800
+        - asset: assets/fonts/bold.ttf
+          weight: 700
+        - asset: assets/fonts/semi-bold.ttf
+          weight: 600
+        - asset: assets/fonts/medium.ttf
+          weight: 500
+        - asset: assets/fonts/regular.ttf
+          weight: 400
+        - asset: assets/fonts/light.ttf
+          weight: 300
+        - asset: assets/fonts/extra-light.ttf
+          weight: 200
+flutter_gen:
+  output: lib/generated/
+  line_length: 120
+  integrations:
+    flutter_svg: true
+flutter_intl:
+  enabled: true
+  arb_dir: lib/shared/l10n
+  output_dir: lib/shared/l10n/generated
+  use_deferred_loading: false
