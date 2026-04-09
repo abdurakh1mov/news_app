@@ -31,21 +31,22 @@ class AppRouter {
       final bool isLoggedIn =
           checkAuthCubit.state.status == CheckAuthStatus.authenticated;
 
-      // printLog("sfamfkmasfkmaskmfkmaw ${state.}")
-
       // Foydalanuvchi hozir qayerda?
       final String location = state.uri.toString();
 
-      // Login sahifasidami?
-      final bool isLoggingIn = location == '/login' || location == '/sign-up';
+      // Auth sahifalari (login, sign-up, reset-password)
+      final bool isOnAuthPages =
+          location.startsWith('/login') ||
+          location == '/login/sign-up' ||
+          location == '/login/reset-password';
 
-      // A) Agar user KIRMAGAN bo'lsa va u Login sahifasida BO'LMASA -> Loginga otamiz
-      if (!isLoggedIn && !isLoggingIn) {
+      // A) Agar user KIRMAGAN bo'lsa va u Auth sahifalarida BO'LMASA -> Loginga otamiz
+      if (!isLoggedIn && !isOnAuthPages) {
         return '/login';
       }
 
-      // B) Agar user KIRGAN bo'lsa va u Login sahifasida TURGAN bo'lsa -> Homega otamiz
-      if (isLoggedIn && isLoggingIn) {
+      // B) Agar user KIRGAN bo'lsa va u Auth sahifalarida TURGAN bo'lsa -> Homega otamiz
+      if (isLoggedIn && isOnAuthPages) {
         return '/home';
       }
 
@@ -63,7 +64,7 @@ class AppRouter {
               GoRoute(
                 path: '/home',
                 name: RouteNames.home,
-                builder: (context, state) => const HomeScreen(),
+                builder: (context, state) => HomeScreen.provider(),
               ),
             ],
           ),

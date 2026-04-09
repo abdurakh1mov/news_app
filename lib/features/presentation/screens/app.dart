@@ -1,4 +1,6 @@
 import 'package:news_app/core/utils/all_imports.dart';
+import 'package:news_app/features/presentation/components/app_lifecycle_wrapper.dart';
+import 'package:news_app/features/presentation/state_management/main/settings/settings_cubit.dart';
 
 final GlobalKey<ScaffoldMessengerState> rootScaffoldMessengerKey =
     GlobalKey<ScaffoldMessengerState>();
@@ -17,16 +19,25 @@ class App extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp.router(
-      routerConfig: router,
-      localizationsDelegates: _localizationsDelegates,
-      supportedLocales: S.delegate.supportedLocales,
-      locale: const Locale('uz'),
-      theme: AppTheme.light,
-      darkTheme: AppTheme.dark,
-      themeMode: ThemeMode.dark,
-      title: 'News-App',
-      debugShowCheckedModeBanner: false,
+    return MultiBlocProvider(
+      providers: [BlocProvider<SettingsCubit>(create: (_) => getIt())],
+      child: AppLifecycleWrapper(
+        child: BlocBuilder<SettingsCubit, SettingsState>(
+          builder: (context, state) {
+            return MaterialApp.router(
+              routerConfig: router,
+              localizationsDelegates: _localizationsDelegates,
+              supportedLocales: S.delegate.supportedLocales,
+              locale: state.locale,
+              theme: AppTheme.light,
+              darkTheme: AppTheme.dark,
+              themeMode: state.themeMode,
+              title: 'News-App',
+              debugShowCheckedModeBanner: false,
+            );
+          },
+        ),
+      ),
     );
   }
 }

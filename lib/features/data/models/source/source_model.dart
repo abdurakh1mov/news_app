@@ -5,8 +5,7 @@ part 'source_model.g.dart';
 
 @freezed
 abstract class SourceModel with _$SourceModel {
-  const factory SourceModel({required dynamic id, required String name}) =
-      _SourceModel;
+  const factory SourceModel({String? id, String? name}) = _SourceModel;
 
   factory SourceModel.fromJson(Map<String, dynamic> json) =>
       _$SourceModelFromJson(json);

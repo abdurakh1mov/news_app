@@ -57,6 +57,12 @@ class $AssetsIconsGen {
   /// File path: assets/icons/home.svg
   SvgGenImage get home => const SvgGenImage('assets/icons/home.svg');
 
+  /// File path: assets/icons/menu.svg
+  SvgGenImage get menu => const SvgGenImage('assets/icons/menu.svg');
+
+  /// File path: assets/icons/notification.svg
+  SvgGenImage get notification => const SvgGenImage('assets/icons/notification.svg');
+
   /// File path: assets/icons/profile.svg
   SvgGenImage get profile => const SvgGenImage('assets/icons/profile.svg');
 
@@ -64,7 +70,7 @@ class $AssetsIconsGen {
   SvgGenImage get search => const SvgGenImage('assets/icons/search.svg');
 
   /// List of all assets
-  List<SvgGenImage> get values => [apple, facebook, google, home, profile, search];
+  List<SvgGenImage> get values => [apple, facebook, google, home, menu, notification, profile, search];
 }
 
 class Assets {

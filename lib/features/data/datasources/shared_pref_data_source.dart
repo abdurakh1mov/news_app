@@ -8,6 +8,8 @@ abstract interface class SharedPrefDataSource {
   Future<void> clearUserData();
   Future<void> loggedIn(bool value);
   Future<bool> isLoggedIn();
+  Future<String> getLanguage();
+  Future<void> setLanguage({required String language});
 }
 
 @LazySingleton(as: SharedPrefDataSource)
@@ -17,6 +19,7 @@ class SettingsLocalDataSourceImpl implements SharedPrefDataSource {
 
   static const String _themeKey = 'theme_mode';
   static const String _loggedInKey = 'is_logged_in';
+  static const String _languageKey = 'language';
 
   @override
   Future<void> saveThemeMode(ThemeMode mode) async {
@@ -48,5 +51,15 @@ class SettingsLocalDataSourceImpl implements SharedPrefDataSource {
   @override
   Future<bool> isLoggedIn() async {
     return _prefs.getBool(_loggedInKey) ?? false;
+  }
+
+  @override
+  Future<String> getLanguage() async {
+    return _prefs.getString(_languageKey) ?? 'en';
+  }
+
+  @override
+  Future<void> setLanguage({required String language}) async {
+    await _prefs.setString(_languageKey, language);
   }
 }

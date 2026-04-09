@@ -2,7 +2,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 import 'package:injectable/injectable.dart';
-import 'package:news_app/core/injector/injector.dart';
+import 'package:news_app/core/utils/all_imports.dart';
 
 abstract interface class AuthService {
   Future<UserCredential> signInWithEmailAndPassword({
@@ -93,7 +93,7 @@ class AuthServiceImpl implements AuthService {
       }
       return userCredential;
     } catch (e) {
-      printLog('Error: $e');
+      debugPrint('Error: $e');
       rethrow;
     }
   }

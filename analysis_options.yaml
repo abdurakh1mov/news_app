@@ -20,6 +20,7 @@ analyzer:
     - "**/*.env.g.dart"
     - "**/*.gr.dart"
 
+   
 linter:
   rules:
     # Code quality
@@ -30,6 +31,7 @@ linter:
     unnecessary_this: true
     sort_constructors_first: true
     use_super_parameters: true
+    require_trailing_commas: true
 
     # Parameters and variables
     prefer_final_locals: true

@@ -19,17 +19,31 @@ dependencies:
   screen:
     path: packages/screen
 
-    
+  # Dio request/response loglarini chiroyli chiqarish
+  flutter_pretty_dio_logger: ^3.0.0
+
+  # Flutter uchun eng yaxshi ikonlar to'plami
   cupertino_icons: ^1.0.8
+
+  # Environment variables management
   envied: ^1.1.1
+
+  # SVG formatdagi ikonlarni ishlatish uchun
   flutter_svg: ^2.2.3
+
+  # State management va data modeling uchun annotationlar
   freezed_annotation: ^3.1.0
+
+  # Code generation uchun kerak bo'lgan paketlar
   built_value: ^8.11.1
   built_collection: ^5.1.1
+  
+
   flutter_bloc: ^9.1.0
   get_it: ^8.0.3
   go_router: ^17.0.1
   firebase_core: ^4.3.0
+  firebase_analytics: ^12.1.2
   firebase_auth: ^6.1.3
   google_sign_in: ^7.2.0
   cloud_firestore: ^6.1.1
@@ -42,6 +56,11 @@ dependencies:
   equatable: ^2.0.8
   flutter_secure_storage: ^10.0.0
   shared_preferences: ^2.5.4
+
+  # JSON serialization uchun annotationlar
+  json_annotation: ^4.11.0
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
 
 dev_dependencies:
   flutter_test:

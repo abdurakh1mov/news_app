@@ -33,6 +33,30 @@ migrate_working_dir/
 /build/
 /coverage/
 
+# Generated files (code generation)
+*.g.dart
+*.freezed.dart
+*.gr.dart
+*.config.dart
+*.mocks.dart
+
+# Environment files
+.env
+.env.*
+!.env.example
+*.env
+
+# API Keys and sensitive data
+/lib/core/constants/api_keys.dart
+google-services.json
+GoogleService-Info.plist
+
+# Firebase
+/android/app/google-services.json
+/ios/Runner/GoogleService-Info.plist
+/ios/firebase_app_id_file.json
+.firebase/
+
 # Symbolication related
 app.*.symbols
 
@@ -44,5 +68,67 @@ app.*.map.json
 /android/app/profile
 /android/app/release
 
+# iOS related
+/ios/Pods/
+/ios/.symlinks/
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.podspec
+/ios/Runner/GeneratedPluginRegistrant.*
+
+# macOS related
+/macos/Flutter/GeneratedPluginRegistrant.swift
+
+# Windows related
+/windows/flutter/generated_plugin_registrant.cc
+/windows/flutter/generated_plugin_registrant.h
+
+# Linux related
+/linux/flutter/generated_plugin_registrant.cc
+/linux/flutter/generated_plugin_registrant.h
+
+# Web related
+/web/flutter_service_worker.js
+/web/index.html
+/web/main.dart.js
+/web/main.dart.js.map
+
+# Coverage
+/coverage/
+lcov.info
+
 # FVM Version Cache
 .fvm/
+
+# VSCode settings (optional - uncomment if you want to ignore)
+.vscode/settings.json
+.vscode/launch.json
+
+# Temporary files
+*.tmp
+*.temp
+
+# Log files
+*.log
+logs/
+
+# Dependency directories
+node_modules/
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+
+# Flutter version management
+.flutter-version
+
+# Build artifacts
+*.apk
+*.ipa
+*.app
+*.dmg
+
+# Keystore files (Android)
+*.jks
+*.keystore
+key.properties
+android/key.properties

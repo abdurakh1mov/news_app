@@ -15,7 +15,7 @@ T _$identity<T>(T value) => value;
 /// @nodoc
 mixin _$SourceModel {
 
- dynamic get id; String get name;
+ String? get id; String? get name;
 /// Create a copy of SourceModel
 /// with the given fields replaced by the non-null parameter values.
 @JsonKey(includeFromJson: false, includeToJson: false)
@@ -28,12 +28,12 @@ $SourceModelCopyWith<SourceModel> get copyWith => _$SourceModelCopyWithImpl<Sour
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is SourceModel&&const DeepCollectionEquality().equals(other.id, id)&&(identical(other.name, name) || other.name == name));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is SourceModel&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(id),name);
+int get hashCode => Object.hash(runtimeType,id,name);
 
 @override
 String toString() {
@@ -48,7 +48,7 @@ abstract mixin class $SourceModelCopyWith<$Res>  {
   factory $SourceModelCopyWith(SourceModel value, $Res Function(SourceModel) _then) = _$SourceModelCopyWithImpl;
 @useResult
 $Res call({
- dynamic id, String name
+ String? id, String? name
 });
 
 
@@ -65,11 +65,11 @@ class _$SourceModelCopyWithImpl<$Res>
 
 /// Create a copy of SourceModel
 /// with the given fields replaced by the non-null parameter values.
-@pragma('vm:prefer-inline') @override $Res call({Object? id = freezed,Object? name = null,}) {
+@pragma('vm:prefer-inline') @override $Res call({Object? id = freezed,Object? name = freezed,}) {
   return _then(_self.copyWith(
 id: freezed == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
-as dynamic,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
-as String,
+as String?,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String?,
   ));
 }
 
@@ -154,7 +154,7 @@ return $default(_that);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( dynamic id,  String name)?  $default,{required TResult orElse(),}) {final _that = this;
+@optionalTypeArgs TResult maybeWhen<TResult extends Object?>(TResult Function( String? id,  String? name)?  $default,{required TResult orElse(),}) {final _that = this;
 switch (_that) {
 case _SourceModel() when $default != null:
 return $default(_that.id,_that.name);case _:
@@ -175,7 +175,7 @@ return $default(_that.id,_that.name);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( dynamic id,  String name)  $default,) {final _that = this;
+@optionalTypeArgs TResult when<TResult extends Object?>(TResult Function( String? id,  String? name)  $default,) {final _that = this;
 switch (_that) {
 case _SourceModel():
 return $default(_that.id,_that.name);case _:
@@ -195,7 +195,7 @@ return $default(_that.id,_that.name);case _:
 /// }
 /// ```
 
-@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( dynamic id,  String name)?  $default,) {final _that = this;
+@optionalTypeArgs TResult? whenOrNull<TResult extends Object?>(TResult? Function( String? id,  String? name)?  $default,) {final _that = this;
 switch (_that) {
 case _SourceModel() when $default != null:
 return $default(_that.id,_that.name);case _:
@@ -210,11 +210,11 @@ return $default(_that.id,_that.name);case _:
 @JsonSerializable()
 
 class _SourceModel implements SourceModel {
-  const _SourceModel({required this.id, required this.name});
+  const _SourceModel({this.id, this.name});
   factory _SourceModel.fromJson(Map<String, dynamic> json) => _$SourceModelFromJson(json);
 
-@override final  dynamic id;
-@override final  String name;
+@override final  String? id;
+@override final  String? name;
 
 /// Create a copy of SourceModel
 /// with the given fields replaced by the non-null parameter values.
@@ -229,12 +229,12 @@ Map<String, dynamic> toJson() {
 
 @override
 bool operator ==(Object other) {
-  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SourceModel&&const DeepCollectionEquality().equals(other.id, id)&&(identical(other.name, name) || other.name == name));
+  return identical(this, other) || (other.runtimeType == runtimeType&&other is _SourceModel&&(identical(other.id, id) || other.id == id)&&(identical(other.name, name) || other.name == name));
 }
 
 @JsonKey(includeFromJson: false, includeToJson: false)
 @override
-int get hashCode => Object.hash(runtimeType,const DeepCollectionEquality().hash(id),name);
+int get hashCode => Object.hash(runtimeType,id,name);
 
 @override
 String toString() {
@@ -249,7 +249,7 @@ abstract mixin class _$SourceModelCopyWith<$Res> implements $SourceModelCopyWith
   factory _$SourceModelCopyWith(_SourceModel value, $Res Function(_SourceModel) _then) = __$SourceModelCopyWithImpl;
 @override @useResult
 $Res call({
- dynamic id, String name
+ String? id, String? name
 });
 
 
@@ -266,11 +266,11 @@ class __$SourceModelCopyWithImpl<$Res>
 
 /// Create a copy of SourceModel
 /// with the given fields replaced by the non-null parameter values.
-@override @pragma('vm:prefer-inline') $Res call({Object? id = freezed,Object? name = null,}) {
+@override @pragma('vm:prefer-inline') $Res call({Object? id = freezed,Object? name = freezed,}) {
   return _then(_SourceModel(
 id: freezed == id ? _self.id : id // ignore: cast_nullable_to_non_nullable
-as dynamic,name: null == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
-as String,
+as String?,name: freezed == name ? _self.name : name // ignore: cast_nullable_to_non_nullable
+as String?,
   ));
 }
 

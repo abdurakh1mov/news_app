@@ -9,8 +9,10 @@ class SettingsRepositoryImpl implements SharedPrefRepository {
   final SharedPrefDataSource _dataSource;
 
   @override
-  Future<void> setThemeMode(ThemeMode mode) async {
-    await _dataSource.saveThemeMode(mode);
+  @override
+  ThemeMode setThemeMode({required ThemeMode mode}) {
+    _dataSource.saveThemeMode(mode);
+    return mode;
   }
 
   @override
@@ -31,5 +33,15 @@ class SettingsRepositoryImpl implements SharedPrefRepository {
   @override
   Future<void> clearUserData() {
     return _dataSource.clearUserData();
+  }
+
+  @override
+  Future<String> getLanguage() {
+    return _dataSource.getLanguage();
+  }
+
+  @override
+  Future<void> setLanguage({required String language}) {
+    return _dataSource.setLanguage(language: language);
   }
 }
